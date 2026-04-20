@@ -1,0 +1,26 @@
+title: Karol's Blog
+author: Karol Baginski
+description: >-
+  Notes on AI, developer tooling, and engineering workflows.
+baseurl: ""
+url: ""
+
+theme: minima
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+minima:
+  skin: auto
+
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
